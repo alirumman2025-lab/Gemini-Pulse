@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Pulse",
+  "description": "A high-performance AI chat application featuring ultra-low latency with Gemini Flash-Lite and deep reasoning with Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
